@@ -753,21 +753,36 @@ export function PremiumBookingExperience() {
               )}
             </section>
             <aside className="space-y-5 lg:sticky lg:top-6">
-              <div className="rounded-3xl bg-slate-950 p-6 text-white">
-                <ShieldCheck className="h-7 w-7 text-amber-400" />
-                <h2 className="mt-4 text-xl font-bold">
+              <div className="rounded-3xl border border-amber-200/80 bg-gradient-to-br from-amber-50 via-[#FFFDF7] to-amber-100/70 p-6 text-slate-900 shadow-xs">
+                <div className="flex items-center justify-between gap-2">
+                  <div className="inline-flex items-center gap-2 rounded-full bg-amber-200/60 px-3 py-1 text-xs font-bold text-amber-950">
+                    <ShieldCheck className="h-4 w-4 text-amber-700" />
+                    <span>Private AC Sedan</span>
+                  </div>
+                  <span className="text-xs font-semibold text-slate-500">
+                    Dzire / Aura · 4 Seater
+                  </span>
+                </div>
+                <div className="mt-4 flex justify-center">
+                  <img
+                    src="/cars/sedan.webp"
+                    alt="Private AC Sedan Cab"
+                    className="h-36 w-auto object-contain mix-blend-multiply"
+                  />
+                </div>
+                <h2 className="mt-3 text-xl font-bold text-slate-950">
                   Aapki apni cab,
                   <br />
                   aasaan booking.
                 </h2>
-                <p className="mt-3 text-sm leading-relaxed text-slate-300">
+                <p className="mt-3 text-sm leading-relaxed text-slate-700">
                   1. Apni trip chunein
                   <br />
                   2. Advance dekar request bhejein
                   <br />
                   3. Final confirmation ka intezaar karein
                 </p>
-                <p className="mt-5 border-t border-slate-700 pt-4 text-sm leading-relaxed text-amber-200">
+                <p className="mt-5 border-t border-amber-200 pt-4 text-sm font-medium leading-relaxed text-amber-950">
                   Sirf payment se cab confirm nahi hoti. Hum aapko WhatsApp par
                   update denge.
                 </p>
